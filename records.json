@@ -1,0 +1,212 @@
+{
+  "roles": [
+    {
+      "role": "一般社員",
+      "view": "自分の担当分",
+      "change": "自分の担当分",
+      "manage": "不可"
+    },
+    {
+      "role": "営業責任者",
+      "view": "営業部の全件",
+      "change": "営業部の全件",
+      "manage": "不可"
+    },
+    {
+      "role": "管理者",
+      "view": "なし",
+      "change": "なし",
+      "manage": "可"
+    }
+  ],
+  "cases": [
+    {
+      "id": "S1",
+      "owner": "社員1",
+      "department": "営業部",
+      "progress": "商談中"
+    },
+    {
+      "id": "S2",
+      "owner": "社員2",
+      "department": "営業部",
+      "progress": "商談中"
+    },
+    {
+      "id": "K1",
+      "owner": "社員6",
+      "department": "別の部",
+      "progress": "商談中"
+    }
+  ],
+  "operations": [
+    {
+      "id": 1,
+      "employee": "社員1",
+      "role": "一般社員",
+      "target": "S1",
+      "action": "開く",
+      "menu": "表示",
+      "A": "通過",
+      "B": "通過",
+      "savedA": null,
+      "savedB": null
+    },
+    {
+      "id": 2,
+      "employee": "社員1",
+      "role": "一般社員",
+      "target": "S1",
+      "action": "進捗を変える",
+      "menu": "表示",
+      "A": "通過",
+      "B": "通過",
+      "savedA": null,
+      "savedB": null
+    },
+    {
+      "id": 3,
+      "employee": "社員1",
+      "role": "一般社員",
+      "target": "S2",
+      "action": "開く",
+      "menu": "非表示",
+      "A": "通過",
+      "B": "拒否",
+      "savedA": null,
+      "savedB": null
+    },
+    {
+      "id": 4,
+      "employee": "社員1",
+      "role": "一般社員",
+      "target": "S2",
+      "action": "進捗を変える",
+      "menu": "非表示",
+      "A": "通過",
+      "B": "拒否",
+      "savedA": "完了",
+      "savedB": "商談中"
+    },
+    {
+      "id": 5,
+      "employee": "社員1",
+      "role": "一般社員",
+      "target": "利用者管理",
+      "action": "追加する",
+      "menu": "非表示",
+      "A": "通過",
+      "B": "拒否",
+      "savedA": null,
+      "savedB": null
+    },
+    {
+      "id": 6,
+      "employee": "社員1",
+      "role": "一般社員",
+      "target": "利用者管理",
+      "action": "役割を変える",
+      "menu": "非表示",
+      "A": "通過",
+      "B": "拒否",
+      "savedA": null,
+      "savedB": null
+    },
+    {
+      "id": 7,
+      "employee": "社員3",
+      "role": "営業責任者",
+      "target": "S2",
+      "action": "開く",
+      "menu": "表示",
+      "A": "通過",
+      "B": "通過",
+      "savedA": "完了",
+      "savedB": "商談中"
+    },
+    {
+      "id": 8,
+      "employee": "社員3",
+      "role": "営業責任者",
+      "target": "S2",
+      "action": "進捗を変える",
+      "menu": "表示",
+      "A": "通過",
+      "B": "通過",
+      "savedA": null,
+      "savedB": "保留"
+    },
+    {
+      "id": 9,
+      "employee": "社員3",
+      "role": "営業責任者",
+      "target": "K1",
+      "action": "開く",
+      "menu": "非表示",
+      "A": "通過",
+      "B": "拒否",
+      "savedA": null,
+      "savedB": null
+    },
+    {
+      "id": 10,
+      "employee": "社員3",
+      "role": "営業責任者",
+      "target": "K1",
+      "action": "進捗を変える",
+      "menu": "非表示",
+      "A": "通過",
+      "B": "拒否",
+      "savedA": null,
+      "savedB": null
+    },
+    {
+      "id": 11,
+      "employee": "社員4",
+      "role": "管理者",
+      "target": "S1",
+      "action": "開く",
+      "menu": "非表示",
+      "A": "通過",
+      "B": "拒否",
+      "savedA": null,
+      "savedB": null
+    },
+    {
+      "id": 12,
+      "employee": "社員4",
+      "role": "管理者",
+      "target": "S1",
+      "action": "進捗を変える",
+      "menu": "非表示",
+      "A": "通過",
+      "B": "拒否",
+      "savedA": null,
+      "savedB": null
+    },
+    {
+      "id": 13,
+      "employee": "社員4",
+      "role": "管理者",
+      "target": "利用者管理",
+      "action": "追加する",
+      "menu": "表示",
+      "A": "通過",
+      "B": "通過",
+      "savedA": null,
+      "savedB": null
+    },
+    {
+      "id": 14,
+      "employee": "社員4",
+      "role": "管理者",
+      "target": "利用者管理",
+      "action": "役割を変える",
+      "menu": "表示",
+      "A": "通過",
+      "B": "通過",
+      "savedA": null,
+      "savedB": null
+    }
+  ]
+}

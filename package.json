@@ -1,0 +1,12 @@
+{
+  "name": "app-permission-review",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "dependencies": {},
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check review.js && node --check app.js"
+  }
+}
